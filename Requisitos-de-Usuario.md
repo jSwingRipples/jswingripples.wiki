@@ -6,7 +6,7 @@
 .tg .tg-baqh{text-align:center;vertical-align:top}
 .tg .tg-yw4l{vertical-align:top}
 </style>
-<table class="tg">
+<table class="tg" markdown="1">
   <tr>
     <th class="tg-s6z2">Requisitos</th>
     <th class="tg-s6z2">Funcionalidad</th>
