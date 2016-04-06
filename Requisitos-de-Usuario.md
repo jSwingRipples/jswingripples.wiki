@@ -14,7 +14,7 @@
     <th class="tg-baqh">Restricción</th>
   </tr>
   <tr>
-    <td class="tg-031e">[RU0001] Mostrar gráficamente el grafo de dependencias del proyecto</td>
+    <td class="tg-031e"> <a href="https://github.com/jSwingRipples/jswingripples/wiki/RU0001"> RU0001</a> Mostrar gráficamente el grafo de dependencias del proyecto</td>
     <td class="tg-s6z2">X</td>
     <td class="tg-s6z2"></td>
     <td class="tg-baqh"></td>
