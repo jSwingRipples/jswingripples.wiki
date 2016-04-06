@@ -14,7 +14,7 @@
     <th class="tg-baqh">Restricción</th>
   </tr>
   <tr>
-    <td class="tg-031e">RU0001 Mostrar gráficamente el grafo de dependencias del proyecto</td>
+    <td class="tg-031e">[RU0001] Mostrar gráficamente el grafo de dependencias del proyecto</td>
     <td class="tg-s6z2">X</td>
     <td class="tg-s6z2"></td>
     <td class="tg-baqh"></td>
@@ -164,3 +164,7 @@
     <td class="tg-baqh">X</td>
   </tr>
 </table>
+
+[//]: # (These are reference links used in the body of this note and get stripped out when the markdown processor does its job. There is no need to format nicely because it shouldn't be seen. Thanks SO - http://stackoverflow.com/questions/4823468/store-comments-in-markdown-syntax)
+
+[RU0001]: <https://github.com/jSwingRipples/jswingripples/wiki/RU0001>
