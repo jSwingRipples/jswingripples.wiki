@@ -103,6 +103,12 @@
     <td class="tg-baqh">X</td>
     <td class="tg-baqh"></td>
   </tr>
+<tr>
+    <td class="tg-yw4l">     <a href="https://github.com/jSwingRipples/jswingripples/wiki/RU0003.5"> RU0003.5</a> Analizar el código al agregar un proyecto.</td>
+    <td class="tg-baqh"></td>
+    <td class="tg-baqh">X</td>
+    <td class="tg-baqh"></td>
+  </tr>
   <tr>
     <td class="tg-yw4l">     <a href="https://github.com/jSwingRipples/jswingripples/wiki/RU0004"> RU0004</a> Brindar soporte extensivo para búsquedas.</td>
     <td class="tg-baqh">X</td>
