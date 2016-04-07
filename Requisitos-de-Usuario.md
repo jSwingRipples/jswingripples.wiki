@@ -98,6 +98,12 @@
     <td class="tg-baqh">X</td>
   </tr>
   <tr>
+    <td class="tg-yw4l">     <a href="https://github.com/jSwingRipples/jswingripples/wiki/RU0003.4"> RU0003.4</a> Agregar opcion importar proyecto en el menu.</td>
+    <td class="tg-baqh"></td>
+    <td class="tg-baqh">X</td>
+    <td class="tg-baqh"></td>
+  </tr>
+  <tr>
     <td class="tg-yw4l">     <a href="https://github.com/jSwingRipples/jswingripples/wiki/RU0004"> RU0004</a> Brindar soporte extensivo para búsquedas.</td>
     <td class="tg-baqh">X</td>
     <td class="tg-baqh"></td>
