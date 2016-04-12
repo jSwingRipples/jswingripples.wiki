@@ -10,3 +10,7 @@ Welcome to the jswingripples wiki!
 2 [Requisitos de Software]
 
 [Requisitos de Software]: <https://github.com/jSwingRipples/jswingripples/wiki/Requisitos-de-Software>
+
+2 [Escenarios de Uso]
+
+[Escenarios de Uso]: <https://github.com/jSwingRipples/jswingripples/wiki/Escenarios-de-Uso>
