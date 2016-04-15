@@ -62,7 +62,7 @@
     <td class="tg-baqh">X</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">     <a href="https://github.com/jSwingRipples/jswingripples/wiki/RU0009"> RU0009</a> Editor de texto básico, con syntax highlighting</td>
+    <td class="tg-yw4l">     <a href="https://github.com/jSwingRipples/jswingripples/wiki/RU0009"> RU0009</a> Editor de texto básico</td>
     <td class="tg-baqh">X</td>
     <td class="tg-baqh"></td>
     <td class="tg-baqh"></td>
