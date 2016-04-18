@@ -12,5 +12,5 @@
 
 4. **Busqueda**: Para realizar una busqueda bastara con utilizar una opcion del menú o simplemente presionando ctrl+f, aún está por definir, luego se ingresara(n) la(s) palabra(s) requerida(s), el programa buscara los match y diferenciara con colores las distintas palabras, intensificando el color para la palabra con mayor concurrencia. A su vez en el grafo de dependencias se podran visualizar los nodos donde se encuentra(n) la(s) palabra(s) buscada(s), pintadolos del color correspondiente.<a href="https://github.com/jSwingRipples/jswingripples/wiki/RU0004">RU0004<a>
 
-5. ****:
+5. **Guardar Exploración**: Al momento de hacer un analisis, una busqueda o una combinacion de estos, la herramienta, internamente, guardara un registro de las acciones relevantes realizadas, es decir, las palabras buscadas, las carpetas analizadas, etc, con el fin de poder repetir la busqueda o volver hasta donde se quedo en alguna sesión de uso previa. La forma en que se guardara el registro aún no está definida y se espera que el usuario tenga la opción de guardar o no la información, además de poder integrarlo con Github subiendo el archivo generado a una issue de algún proyecto especificado.<a href="https://github.com/jSwingRipples/jswingripples/wiki/RU0007">RU0007<a> y <a href="https://github.com/jSwingRipples/jswingripples/wiki/RU0008">RU0008<a>
 
