@@ -8,5 +8,9 @@
 
 4. **Plugins**: Para poder visualizar el Plugin, sera necesario utilizar Eclipse e instalar el plugin cuando este este operativo. <a href="https://github.com/jSwingRipples/jswingripples/wiki/RU0002"> RU0002</a>
 
-5.**Abrir Clase, variable o método**: Al tener el analisis realizado, el usuario podra abrir el archivo donde este se encuentre haciendo doble click sobre el, se espera, al usar el plugin, que lo abra en el editor de texto del IDE o en un editor propio en caso de que la herramienta sea usada independientemente.<a href="https://github.com/jSwingRipples/jswingripples/wiki/RU0009">RU0009<a>
+5. **Abrir Clase, variable o método**: Al tener el analisis realizado, el usuario podra abrir el archivo donde este se encuentre haciendo doble click sobre el, se espera, al usar el plugin, que lo abra en el editor de texto del IDE o en un editor propio en caso de que la herramienta sea usada independientemente.<a href="https://github.com/jSwingRipples/jswingripples/wiki/RU0009">RU0009<a>
+
+4. **Busqueda**: Para realizar una busqueda bastara con utilizar una opcion del menú o simplemente presionando ctrl+f, aún está por definir, luego se ingresara(n) la(s) palabra(s) requerida(s), el programa buscara los match y diferenciara con colores las distintas palabras, intensificando el color para la palabra con mayor concurrencia. A su vez en el grafo de dependencias se podran visualizar los nodos donde se encuentra(n) la(s) palabra(s) buscada(s), pintadolos del color correspondiente.<a href="https://github.com/jSwingRipples/jswingripples/wiki/RU0004">RU0004<a>
+
+5. ****:
 
